@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agro Forte - Futuro Sustentável</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h1>🌱 Agro Forte</h1>
+
+        <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#tecnologia">Tecnologia</a></li>
+            <li><a href="#simulador">Simulador</a></li>
+        </ul>
+    </nav>
+
+    <section id="inicio" class="hero">
+        <h2>Futuro Sustentável</h2>
+        <p>
+            Produzir alimentos e proteger o meio ambiente podem caminhar juntos.
+        </p>
+
+        <button onclick="mostrarMensagem()">
+            Saiba Mais
+        </button>
+    </section>
+</header>
+
+<main>
+
+<section id="sobre" class="container">
+    <h2>🌾 Agricultura Sustentável</h2>
+
+    <p>
+        A agricultura sustentável utiliza recursos naturais de forma consciente,
+        preservando solo, água e biodiversidade para as próximas gerações.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>💧 Economia de Água</h3>
+            <p>Sistemas inteligentes evitam desperdícios.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌱 Solo Saudável</h3>
+            <p>Práticas sustentáveis aumentam a produtividade.</p>
+        </div>
+
+        <div class="card">
+            <h3>🤖 Tecnologia</h3>
+            <p>Sensores e IA ajudam produtores rurais.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="tecnologia" class="estatisticas">
+
+    <h2>Tecnologia no Campo</h2>
+
+    <div class="numeros">
+
+        <div>
+            <h3 id="agua">0</h3>
+            <p>% Economia de Água</p>
+        </div>
+
+        <div>
+            <h3 id="producao">0</h3>
+            <p>% Aumento da Produção</p>
+        </div>
+
+        <div>
+            <h3 id="carbono">0</h3>
+            <p>% Redução de Carbono</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="simulador" class="container">
+
+    <h2>🌎 Simulador Sustentável</h2>
+
+    <p>
+        Quantas árvores você acredita que uma fazenda sustentável pode plantar por ano?
+    </p>
+
+    <input type="number" id="arvores" placeholder="Digite um número">
+
+    <button onclick="calcularImpacto()">
+        Calcular Impacto
+    </button>
+
+    <h3 id="resultado"></h3>
+
+</section>
+
+</main>
+
+<footer>
+    <p>Projeto Agrinho 2026 - Agro Forte, Futuro Sustentável 🌱</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
